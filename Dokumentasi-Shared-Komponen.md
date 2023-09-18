@@ -12,9 +12,11 @@ Saat ini terdapat 3 tipe varian button yaitu **primary,light,dark,success,dan da
 ### Available Props
 Terdapat beberapa props yang dapat digunakan diantaranya
 * **children** : untuk menyematkan elemen/text ke dalam button
-* **type** : untuk memilih tipe varian button
+* **variant** : untuk memilih tipe varian button
 * **onClick** : untuk memasukan fungsi onClick ke button
-![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/16bc7f60-c2e9-41b9-aa94-bbb12ff5f6c9)
+* **className** : untuk menambahkan custom class ke dalam komponen
+![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/85b5e875-fde3-4084-a608-c2f55a698f3e)
+
 
 ## Menggunakan komponen Input
 Komponen input ini mendukung untuk berbagai tipe input seperti text,number,email,password,dll. Cara menggunakan komponen adalah sebagai berikut:
@@ -29,7 +31,9 @@ Terdapat beberapa props yang dapat digunakan diantaranya
 * **type** : untuk memilih tipe text input
 * **placeholder** : untuk memasukan text placeholder ke dalam text
 * **onChange** : untuk memasukkan fungsi onchange ke input text
-![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/358773be-19d1-49d1-b668-d23cf251bb78)
+* **className** : untuk menambahkan custom class ke dalam input
+![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/795d5c66-7516-4958-bf01-4bcd073b061c)
+
 
 ## Menggunakan komponen Select
 ### 1. Import terlebih dahulu komponen Input
@@ -41,7 +45,8 @@ Terdapat beberapa props yang dapat digunakan diantaranya
 Terdapat beberapa props yang dapat digunakan diantaranya
 * **children** : untuk menyematkan opsi-opsi dari select input
 * **onChange** : untuk memasukkan fungsi onchange ke input text
-![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/69e66b52-1777-44ba-b712-f8396e268051)
+* **className** : untuk memasukan custom class ke dalam komponen
+![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/07c0b875-a314-44fe-bcf0-935f3d6522b7)
 
 ## Menggunakan komponen BaseCard
 Komponen ini digunakan untuk membuat base layer dari card (di dalem BaseCard bebas di isi elemen apa aja). Cara menggunakan komponen sebagai berikut:
@@ -49,9 +54,9 @@ Komponen ini digunakan untuk membuat base layer dari card (di dalem BaseCard beb
 ### 1. Import terlebih dahulu komponen BaseCard
 ![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/eb364430-d1a0-432e-b83c-da539abaa71a)
 ### 2. Gunakan komponen di dalam template
-![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/667ab088-59d7-44bf-ad1b-78f534174b31)
+![code](https://github.com/ibrahimaji/project-novatica/assets/68658696/4332a770-1e77-4d4c-87a3-721a2c42dcff)
 
 ### Available Props
 Terdapat beberapa props yang dapat digunakan diantaranya
 * **children** : untuk menyematkan elemen-elemen di dalam card nya
-* **withClass** : untuk menambahkan custom class ke dalam card
+* **className** : untuk menambahkan custom class ke dalam card
